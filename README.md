@@ -7,7 +7,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
-[![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](http://16.184.30.214/api)
+[![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://frigogo.duckdns.org/api-docs)
 [![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)](https://nginx.org/)
 [![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)](https://aws.amazon.com/)
 
@@ -19,7 +19,7 @@
 백엔드 서버는 **Node.js, NestJS, Prisma ORM**을 기반으로 설계되었으며, 단순한 CRUD를 넘어 **다중 소셜 인증(OAuth 2.0), OpenAI 연동 AI 레시피 추천 엔진, 집밥 커뮤니티(게시글·댓글·좋아요), 트랜잭션 기반 뱃지 보상 및 자동 레벨업 시스템, 그리고 주간 환경 통계(탄소 절감·절약 금액) 자동 연산 로직**을 안정적으로 처리합니다.
 
 * **🔗 라이브 서비스 링크**: [https://frigogo.duckdns.org/](https://frigogo.duckdns.org/) (AWS EC2 · Ubuntu)
-* **📘 API 명세서 (Swagger)**: [http://16.184.30.214/api](http://16.184.30.214:10000/api-docs)
+* **📘 API 명세서 (Swagger)**: [https://frigogo.duckdns.org/api-docs](https://frigogo.duckdns.org/api-docs)
 * **📦 배포 전용 레포지토리**: `/deploy-frigogo`
 * **📑 상세 기술 명세 및 트러블슈팅**: 👉 **[FrigoGo GitHub Wiki 바로가기](../../wiki)**
 
